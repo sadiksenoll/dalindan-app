@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_panel"
+        android:icon="@drawable/ic_kesfet"
+        android:title="Panel" />
+
+    <item
+        android:id="@+id/nav_orders"
+        android:icon="@drawable/ic_siparisler"
+        android:title="Siparişler" />
+
+    <item
+        android:id="@+id/nav_shop"
+        android:icon="@drawable/ic_product"
+        android:title="Mağazam" />
+
+    <item
+        android:id="@+id/nav_profile"
+        android:icon="@drawable/ic_profil"
+        android:title="Profil" />
+
+</menu>
